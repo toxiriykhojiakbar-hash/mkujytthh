@@ -1,0 +1,224 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background-color: black;
+    font-family: Arial, sans-serif, Quantico;
+}
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+.inpt{
+    width: 200px;
+    height: 30px;
+}
+.navigator{
+    display: flex;
+    justify-content: space-between;
+}
+.wrapper{
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+.title{
+    color: white;
+      font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.title1{
+    color: orange;
+  font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;    
+line-height: 100%;
+letter-spacing: 0%;
+}
+.header{
+    background-color: #272C3D;
+    height: 80px;
+}
+.sele{
+    width: 165px;
+    height: 30px;
+    margin-top: 26px;
+    background-color: #00000080;
+    color: white;
+    border-radius: 5px;
+}
+.inpt{
+    background-color: #404864;
+    margin-top: 26px;
+    margin-left: 450px;
+    border-radius: 5px;  
+}
+.sectionota{
+    background-image: url(./95254beaaafd285b4e172b29b2bb169b461afa6d.jpg);
+    background-repeat: no-repeat;
+    height: 730px;
+    background-size: cover;
+}
+.wrapperota{
+    background-color: black;
+    height: 400px;
+}
+.title2{
+    font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+color: white;
+line-height: 100%;
+letter-spacing: 0%;
+margin-top: 60px;
+}
+.wrapper2{
+    display: flex;
+    justify-content: center;
+}
+.image{
+    background-color: #fff;
+    transform: rotate(180deg);
+    margin-top: 135px;
+}
+.container2{
+    max-width: 1300px;
+    margin: 0 auto;
+}
+.navigator2{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.image11{
+    background-color: #fff;
+    margin-top: 135px;
+}
+.image2{
+    margin-top: 50px;
+}
+.wrapperota2{
+    background-color: #1B1E27;
+    height: 928px;
+    width: 1400px;
+    margin: 0 auto;
+}
+.title3{
+    font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+color: white;
+line-height: 100%;
+letter-spacing: 0%;
+padding-top: 50px;
+}
+.container3
+{
+    max-width: 900px;
+    margin: 0 auto; 
+
+}
+.image3{
+    margin-top: 30px;
+}
+.title4{
+    font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+color: white;
+line-height: 100%;
+letter-spacing: 0%;
+padding-top: 40px;
+padding-left: 40px;
+
+}
+.wrapper4{
+    display: flex;
+}
+.title33{
+    font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+color: white;
+line-height: 100%;
+letter-spacing: 0%;
+padding-top: 50px;
+}
+.container4
+{
+    max-width: 900px;
+    margin: 0 auto; 
+
+}
+.section4{
+    margin-top: 130px;
+}
+.wrapota{
+    display: flex;;
+}
+.title44{
+    font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+color: white;
+line-height: 100%;
+letter-spacing: 0%;
+padding-top: 50px;
+padding-left: 40px;
+
+}
+.wrapota2{
+    background-color: #272C3D;
+    height: 70px;
+}
+.container5{
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+.title10{
+    color: white;
+      font-family: Quantico;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.title10:hover{
+    color: #FF9C28;
+
+}
+.navigator5{
+    display: flex;
+    justify-content: space-between;
+}
+.wraper{
+    display: flex;
+    margin-top: 23px;
+    gap: 40px;
+}
+.image12{
+    margin-top: 15px;
+}
+.title:hover{
+    color: #FF9C28;
+
+}
